@@ -1,0 +1,28 @@
+# Python Virtual Environment
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE
+.vscode/
+.idea/
+
+# Environment Variables (CRITICAL!)
+.env
+
+# Large Files & Data
+stage_03_rag_and_memory/project_04_rag_agent/chroma_db/
+stage_03_rag_and_memory/project_04_rag_agent/model_cache/
+stage_03_rag_and_memory/project_04_rag_agent/数学建模算法与应用/
+stage_06_advanced/project_10_data_analysis/output/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
